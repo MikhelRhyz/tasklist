@@ -4,7 +4,6 @@ body {
 
 #taskList li {
   display: flex;
-  justify-content: space-between;
   align-items: center;
   padding: 8px 12px;
 }
@@ -12,4 +11,12 @@ body {
 #taskList li.completed {
   text-decoration: line-through;
   color: gray;
+}
+
+i{
+    margin-right: 5px;
+}
+
+.icon-container{
+    justify-self: end;
 }
