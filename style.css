@@ -20,3 +20,7 @@ i{
 .icon-container{
     justify-self: end;
 }
+
+.text-decoration-line-through{
+  text-decoration: line-through;
+}
